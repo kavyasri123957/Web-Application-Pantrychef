@@ -1,0 +1,95 @@
+export interface IngredientItem {
+  id: string;
+  name: string;
+  icon: string;
+  category: 'Vegetables' | 'South Indian' | 'North Indian' | 'Non-Vegetarian' | 'Common / Spices';
+}
+
+export const ALL_INGREDIENTS: IngredientItem[] = [
+  // --- VEGETABLES ---
+  { id: 'v1', name: 'Potato', icon: '🥔', category: 'Vegetables' },
+  { id: 'v2', name: 'Tomato', icon: '🍅', category: 'Vegetables' },
+  { id: 'v3', name: 'Onion', icon: '🧅', category: 'Vegetables' },
+  { id: 'v4', name: 'Brinjal', icon: '🍆', category: 'Vegetables' },
+  { id: 'v5', name: 'Okra', icon: '🌱', category: 'Vegetables' },
+  { id: 'v6', name: 'Drumstick', icon: '🥢', category: 'Vegetables' },
+  { id: 'v7', name: 'Bottle Gourd', icon: '🥒', category: 'Vegetables' },
+  { id: 'v8', name: 'Ridge Gourd', icon: '🥒', category: 'Vegetables' },
+  { id: 'v9', name: 'Bitter Gourd', icon: '🥒', category: 'Vegetables' },
+  { id: 'v10', name: 'Snake Gourd', icon: '🥒', category: 'Vegetables' },
+  { id: 'v11', name: 'Carrot', icon: '🥕', category: 'Vegetables' },
+  { id: 'v12', name: 'Beans', icon: '🫘', category: 'Vegetables' },
+  { id: 'v13', name: 'Cabbage', icon: '🥬', category: 'Vegetables' },
+  { id: 'v14', name: 'Cauliflower', icon: '🥦', category: 'Vegetables' },
+  { id: 'v15', name: 'Beetroot', icon: '🍠', category: 'Vegetables' },
+  { id: 'v16', name: 'Pumpkin', icon: '🎃', category: 'Vegetables' },
+  { id: 'v17', name: 'Spinach', icon: '🍃', category: 'Vegetables' },
+  { id: 'v18', name: 'Green Peas', icon: '🫛', category: 'Vegetables' },
+  { id: 'v19', name: 'Capsicum', icon: '🫑', category: 'Vegetables' },
+  { id: 'v20', name: 'Radish', icon: '🥗', category: 'Vegetables' },
+  { id: 'v21', name: 'Sweet Corn', icon: '🌽', category: 'Vegetables' },
+  { id: 'v22', name: 'Cucumber', icon: '🥒', category: 'Vegetables' },
+  { id: 'v23', name: 'Raw Banana', icon: '🍌', category: 'Vegetables' },
+  { id: 'v24', name: 'Cluster Beans', icon: '🫛', category: 'Vegetables' },
+  { id: 'v25', name: 'Ivy Gourd', icon: '🥒', category: 'Vegetables' },
+  { id: 'v26', name: 'Green Beans', icon: '🫛', category: 'Vegetables' },
+  { id: 'v27', name: 'Mushroom', icon: '🍄', category: 'Vegetables' },
+
+  // --- SOUTH INDIAN INGREDIENTS ---
+  { id: 's1', name: 'Coconut', icon: '🥥', category: 'South Indian' },
+  { id: 's2', name: 'Curry Leaves', icon: '🍃', category: 'South Indian' },
+  { id: 's3', name: 'Coriander Leaves', icon: '🌿', category: 'South Indian' },
+  { id: 's4', name: 'Tamarind', icon: '🫘', category: 'South Indian' },
+  { id: 's5', name: 'Toor Dal', icon: '🟡', category: 'South Indian' },
+  { id: 's6', name: 'Moong Dal', icon: '🟡', category: 'South Indian' },
+  { id: 's7', name: 'Urad Dal', icon: '⚪', category: 'South Indian' },
+  { id: 's8', name: 'Chana Dal', icon: '🟡', category: 'South Indian' },
+  { id: 's9', name: 'Rice', icon: '🍚', category: 'South Indian' },
+  { id: 's10', name: 'Ragi', icon: '🌾', category: 'South Indian' },
+  { id: 's11', name: 'Sambar Powder', icon: '🟤', category: 'South Indian' },
+  { id: 's12', name: 'Rasam Powder', icon: '🔴', category: 'South Indian' },
+  { id: 's13', name: 'Mustard Seeds', icon: '🟡', category: 'South Indian' },
+  { id: 's14', name: 'Cumin Seeds', icon: '🤎', category: 'South Indian' },
+  { id: 's15', name: 'Fenugreek Seeds', icon: '🟡', category: 'South Indian' },
+
+  // --- NORTH INDIAN INGREDIENTS ---
+  { id: 'n1', name: 'Paneer', icon: '🧀', category: 'North Indian' },
+  { id: 'n2', name: 'Chickpeas', icon: '🧆', category: 'North Indian' },
+  { id: 'n3', name: 'Rajma', icon: '🫘', category: 'North Indian' },
+  { id: 'n4', name: 'Wheat Flour', icon: '🌾', category: 'North Indian' },
+  { id: 'n5', name: 'Besan', icon: '🟡', category: 'North Indian' },
+  { id: 'n6', name: 'Garam Masala', icon: '🤎', category: 'North Indian' },
+  { id: 'n7', name: 'Kasuri Methi', icon: '🌿', category: 'North Indian' },
+  { id: 'n8', name: 'Butter', icon: '🧈', category: 'North Indian' },
+  { id: 'n9', name: 'Curd', icon: '🥛', category: 'North Indian' },
+  { id: 'n10', name: 'Cream', icon: '🥛', category: 'North Indian' },
+
+  // --- NON-VEGETARIAN ---
+  { id: 'nv1', name: 'Chicken', icon: '🍗', category: 'Non-Vegetarian' },
+  { id: 'nv2', name: 'Chicken Breast', icon: '🍗', category: 'Non-Vegetarian' },
+  { id: 'nv3', name: 'Chicken Wings', icon: '🍗', category: 'Non-Vegetarian' },
+  { id: 'nv4', name: 'Chicken Liver', icon: '🫀', category: 'Non-Vegetarian' },
+  { id: 'nv5', name: 'Egg', icon: '🥚', category: 'Non-Vegetarian' },
+  { id: 'nv6', name: 'Fish', icon: '🐟', category: 'Non-Vegetarian' },
+  { id: 'nv7', name: 'Rohu Fish', icon: '🐟', category: 'Non-Vegetarian' },
+  { id: 'nv8', name: 'Pomfret', icon: '🐠', category: 'Non-Vegetarian' },
+  { id: 'nv9', name: 'Salmon', icon: '🍣', category: 'Non-Vegetarian' },
+  { id: 'nv10', name: 'Prawns', icon: '🦐', category: 'Non-Vegetarian' },
+  { id: 'nv11', name: 'Crab', icon: '🦀', category: 'Non-Vegetarian' },
+  { id: 'nv12', name: 'Mutton', icon: '🥩', category: 'Non-Vegetarian' },
+  { id: 'nv13', name: 'Mutton Keema', icon: '🥩', category: 'Non-Vegetarian' },
+  { id: 'nv14', name: 'Lamb', icon: '🥩', category: 'Non-Vegetarian' },
+
+  // --- COMMON / SPICES ---
+  { id: 'c1', name: 'Garlic', icon: '🧄', category: 'Common / Spices' },
+  { id: 'c2', name: 'Ginger', icon: '🫚', category: 'Common / Spices' },
+  { id: 'c3', name: 'Turmeric Powder', icon: '🟡', category: 'Common / Spices' },
+  { id: 'c4', name: 'Red Chilli Powder', icon: '🌶️', category: 'Common / Spices' },
+  { id: 'c5', name: 'Coriander Powder', icon: '🤎', category: 'Common / Spices' },
+  { id: 'c6', name: 'Black Pepper', icon: '⚫', category: 'Common / Spices' },
+  { id: 'c7', name: 'Salt', icon: '🧂', category: 'Common / Spices' },
+  { id: 'c8', name: 'Cooking Oil', icon: '🛢️', category: 'Common / Spices' },
+  { id: 'c9', name: 'Ghee', icon: '🧈', category: 'Common / Spices' },
+  { id: 'c10', name: 'Lemon', icon: '🍋', category: 'Common / Spices' },
+  { id: 'c11', name: 'Green Chilli', icon: '🌶️', category: 'Common / Spices' },
+];

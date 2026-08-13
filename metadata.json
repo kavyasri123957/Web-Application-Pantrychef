@@ -1,0 +1,6 @@
+{
+  "name": "PantryChef",
+  "description": "Smart recipe recommendations based on ingredients in your pantry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
