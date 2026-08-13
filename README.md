@@ -1,20 +1,49 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 🍳 PantryChef – Intelligent Recipe Recommendation System
 
-# Run and deploy your AI Studio app
+**Developed by:** Nissanki Sri Venkata Lakshmi Kavya
 
-This contains everything you need to run your app locally.
+PantryChef is a full-stack recipe recommendation web application that helps users discover suitable recipes based on the ingredients and quantities available in their pantry. The application provides personalized recipe matching, ingredient management, search and filtering, and multilingual cooking instructions.
 
-View your app in AI Studio: https://ai.studio/apps/390c6ec0-8859-4f28-b9f9-d91b4139d30a
+## 🚀 Live Demo
 
-## Run Locally
+🌐 **[View PantryChef Live](https://web-application-pantrychef.vercel.app)**
 
-**Prerequisites:**  Node.js
+💻 **[GitHub Repository](https://github.com/kavyasri123957/Web-Application-Pantrychef)**
 
+## ✨ Key Features
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- 🔐 User authentication with Login and Sign Up
+- 🥕 Ingredient selection and quantity management
+- 🍲 Recipe matching and personalized recommendations
+- 🔎 Recipe search and category-based filtering
+- 🌐 Multilingual cooking instructions in English, Telugu, Hindi, and Tamil
+- 🔄 Dynamic language switching
+- 📱 Responsive and user-friendly interface
+
+## 🛠️ Technologies Used
+
+- **Frontend:** React, TypeScript, JavaScript, HTML, CSS
+- **Backend:** Node.js, Express.js
+- **Database:** MySQL
+- **Development Tools:** Vite, Git, GitHub
+- **Deployment:** Vercel
+
+## 📂 Project Structure
+
+```text
+PantryChef/
+├── assets/
+├── src/
+│   ├── components/
+│   ├── data/
+│   ├── lib/
+│   ├── utils/
+│   ├── App.tsx
+│   ├── main.tsx
+│   ├── index.css
+│   └── types.ts
+├── index.html
+├── package.json
+├── tsconfig.json
+├── vite.config.ts
+└── README.md
